@@ -12,7 +12,7 @@
 
 Analyze stock market trends, visualize historical prices, and explore real-time financial data through an interactive Streamlit dashboard.
 
-**[🚀 Live demo](https://stock-market-analysis-system-ywt3j5kjthuzjqvjhrtzel.streamlit.app/) · [📖 Case study](https://ahmedatef.dev/projects/stock-market) · [🌐 Portfolio](https://ahmedatef.dev)**
+**[Live demo](https://stock-market-analysis-system-ywt3j5kjthuzjqvjhrtzel.streamlit.app/) · [Case study](https://ahmedatef.dev/projects/stock-market) · [Portfolio](https://ahmedatef.dev)**
 
 </div>
 
