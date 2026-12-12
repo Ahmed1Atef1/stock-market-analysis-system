@@ -12,6 +12,8 @@
 
 Analyze stock market trends, visualize historical prices, and explore real-time financial data through an interactive Streamlit dashboard.
 
+**[🚀 Live demo](https://stock-market-analysis-system-ywt3j5kjthuzjqvjhrtzel.streamlit.app/) · [📖 Case study](https://ahmedatef.dev/projects/stock-market) · [🌐 Portfolio](https://ahmedatef.dev)**
+
 </div>
 
 ---
@@ -226,6 +228,10 @@ streamlit run app.py
 Backend Development • Data Processing • API Integration • Visualization
 
 GitHub: https://github.com/Ahmed1Atef1
+
+LinkedIn: https://www.linkedin.com/in/ahmed-atef-15f234/
+
+Portfolio: https://ahmedatef.dev
 
 ---
 
