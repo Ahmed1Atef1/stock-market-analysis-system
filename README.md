@@ -8,7 +8,7 @@
 ![Plotly](https://img.shields.io/badge/Plotly-Interactive%20Charts-3F4F75?style=for-the-badge\&logo=plotly)
 ![Yahoo Finance](https://img.shields.io/badge/Yahoo%20Finance-API-6001D2?style=for-the-badge)
 
-### 📊 Interactive Stock Market Dashboard & Analysis Tool
+### Interactive Stock Market Dashboard & Analysis Tool
 
 Analyze stock market trends, visualize historical prices, and explore real-time financial data through an interactive Streamlit dashboard.
 
@@ -50,38 +50,38 @@ The project was designed using modular architecture principles for better scalab
 
 # 🚀 Core Features
 
-## 📈 Real-Time Stock Analysis
+## Real-Time Stock Analysis
 
 * Fetch live stock information
 * Display current price & previous close
 * Market cap & trading volume metrics
 
-## 📊 Historical Data Visualization
+## Historical Data Visualization
 
 * Interactive stock trend charts
 * Historical OHLCV analysis
 * Dynamic time period selection
 
-## 📉 Moving Average Analysis
+## Moving Average Analysis
 
 * Configurable moving average window
 * Trend smoothing visualization
 * Improved market trend analysis
 
-## 🔍 Smart Validation System
+## Smart Validation System
 
 * Automatic uppercase normalization
 * Invalid symbol handling
 * Regex-based validation
 * Smart symbol suggestions
 
-## ⚡ Performance Optimization
+## Performance Optimization
 
 * Streamlit caching implementation
 * Reduced repeated API calls
 * Faster dashboard loading
 
-## ❌ Error Handling
+## Error Handling
 
 * API failure management
 * User-friendly error messages
@@ -131,7 +131,7 @@ Streamlit Dashboard
 
 # 📱 Application Preview
 
-## 📊 Dashboard
+## Dashboard
 
 |                   Main Dashboard                  |           Sidebar Controls          |
 | :-----------------------------------------------: | :---------------------------------: |
@@ -139,7 +139,7 @@ Streamlit Dashboard
 
 ---
 
-## 📈 Price Trend Visualization
+## Price Trend Visualization
 
 |                 Price Trend                 |                   Moving Average                  |
 | :-----------------------------------------: | :-----------------------------------------------: |
@@ -147,7 +147,7 @@ Streamlit Dashboard
 
 ---
 
-## 📊 Volume Analysis
+## Volume Analysis
 
 |                 Trading Volume                |
 | :-------------------------------------------: |
@@ -155,7 +155,7 @@ Streamlit Dashboard
 
 ---
 
-## 📉 Historical Data & Metrics
+## Historical Data & Metrics
 
 |                    Historical Table                   |            Stock Metrics            |
 | :---------------------------------------------------: | :---------------------------------: |
@@ -243,6 +243,6 @@ This project is intended for educational and learning purposes.
 
 <div align="center">
 
-### 📈 Developed with Python & Streamlit
+### Developed with Python & Streamlit
 
 </div>
